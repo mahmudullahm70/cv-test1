@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ===== Page Wrapper ===== */
+section {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #111;
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+}
+
+/* ===== Main CV ===== */
+.parent {
+    width: 800px;
+    background-color: #e3eadc;
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* ===== LEFT PANEL ===== */
+.left {
+    width: 35%;
+    padding-bottom: 30px;
+    font-size: 13px;
+    background-color: #f0f4ea;
+}
+
+.img img {
+    height: 110px;
+    width: 110px;
+    border-radius: 50%;
+    margin: 30px auto 10px;
+    border: 3px solid #fff;
+}
+
+.contain,
+.hero-contain,
+.sub-contain {
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+.contain p,
+.hero-contain p,
+.sub-contain p {
+    margin: 6px 0;
+}
+
+.contain i {
+    margin-right: 6px;
+}
+
+.contain a {
+    color: #000;
+}
+
+/* ===== RIGHT PANEL ===== */
+.sub-hero {
+    background-color: #fff;
+    width: 65%;
+    padding: 25px;
+    font-size: 13px;
+}
+
+.text h1 {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.text h4 {
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.text h3 {
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+#sub-title {
+    color: #565454;
+    line-height: 1.5;
+}
+
+/* Lists */
+ul li {
+    margin: 8px 0 8px 18px;
+    color: #565454;
+    line-height: 1.4;
+}
+
+/* Divider */
+.text::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: #000;
+    margin: 20px 0;
+}
+
+/* Featured Projects links */
+ul li a {
+    color: #1a73e8;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .parent {
+        width: 95%;
+        flex-direction: column;
+    }
+
+    .left, .sub-hero {
+        width: 100%;
+    }
+
+    .img img {
+        margin: 20px auto;
+    }
+
+    .contain, .hero-contain, .sub-contain {
+        margin-left: 20px;
+    }
+}
+.left {
+    width: 35%;
+    background: linear-gradient(-45deg, #00ff99, #1a73e8, #ffbb00, #ff4d4d);
+    background-size: 400% 400%;
+    animation: gradientBG 8s ease infinite;
+    padding-bottom: 30px;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
